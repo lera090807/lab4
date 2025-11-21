@@ -1,0 +1,440 @@
+.home-container {
+  min-height: 100vh;
+  background-color: white;
+}
+
+.home-container.dark {
+  background-color: #000;
+}
+
+.home-promo-banner {
+  background: linear-gradient(to bottom right, rgb(251, 113, 133), rgb(244, 63, 94), rgb(219, 39, 119));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-promo-stars {
+  position: absolute;
+  inset: 0;
+}
+
+.home-promo-star {
+  position: absolute;
+  opacity: 0.3;
+  font-size: 3rem;
+  transform: rotate(12deg);
+}
+
+.home-promo-star-1 {
+  top: 2.5rem;
+  left: 5rem;
+  font-size: 3.75rem;
+}
+
+.home-promo-star-2 {
+  top: 8rem;
+  right: 8rem;
+  font-size: 3rem;
+  transform: rotate(-12deg);
+}
+
+.home-promo-star-3 {
+  bottom: 5rem;
+  left: 25%;
+  font-size: 2.25rem;
+  transform: rotate(45deg);
+}
+
+.home-promo-star-4 {
+  top: 33%;
+  right: 25%;
+  font-size: 3rem;
+  transform: rotate(-45deg);
+}
+
+.home-promo-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  position: relative;
+  z-index: 10;
+}
+
+.home-promo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.home-promo-form-container {
+  display: flex;
+  justify-content: center;
+}
+
+.home-promo-form-box {
+  background-color: rgba(244, 114, 182, 0.8);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transform: scale(1);
+  transition: transform 0.3s;
+}
+
+.home-promo-form-box:hover {
+  transform: scale(1.05);
+}
+
+.home-promo-form {
+  text-align: center;
+}
+
+.home-promo-form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgb(17, 24, 39);
+  margin-bottom: 1rem;
+}
+
+.home-promo-input {
+  background-color: white;
+  color: rgb(17, 24, 39);
+  padding: 1.5rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  text-align: center;
+  outline: none;
+  border: none;
+}
+
+.home-promo-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(236, 72, 153);
+}
+
+.home-promo-error {
+  color: rgb(220, 38, 38);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.home-promo-success {
+  color: rgb(22, 163, 74);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.home-promo-submit {
+  background-color: rgb(31, 41, 55);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+  transition: background-color 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.home-promo-submit:hover {
+  background-color: rgb(17, 24, 39);
+}
+
+.home-promo-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.home-promo-text p {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-promo-text p:last-of-type {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.9;
+}
+
+.home-promo-link {
+  display: inline-block;
+  background-color: #000;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+
+.home-promo-link:hover {
+  background-color: rgb(31, 41, 55);
+}
+
+
+.home-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+  position: relative;
+  z-index: 10;
+}
+
+.home-pagination-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: white;
+  border-radius: 9999px;
+}
+
+.home-pagination-dot.inactive {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.home-categories {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.home-categories-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: rgb(17, 24, 39);
+}
+
+.home-categories.dark .home-categories-title {
+  color: white;
+}
+
+.home-categories-list {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+}
+
+.home-category-link {
+  flex-shrink: 0;
+  width: 7rem;
+  text-align: center;
+}
+
+.home-category-circle {
+  width: 7rem;
+  height: 7rem;
+  background-color: white;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.home-category-circle:hover {
+  background-color: rgb(252, 231, 243);
+}
+
+.home-category-circle.dark {
+  background-color: rgb(31, 41, 55);
+}
+
+.home-category-circle.dark:hover {
+  background-color: rgb(131, 24, 67);
+}
+
+.home-category-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9999px;
+}
+
+.home-category-name {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgb(55, 65, 81);
+}
+
+.home-category-name.dark {
+  color: rgb(209, 213, 219);
+}
+
+.home-bottom-banner {
+  background-color: rgb(244, 114, 182);
+  color: white;
+  padding: 1rem 0;
+}
+
+.home-bottom-banner-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.home-bottom-banner-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  color: white;
+}
+
+.home-bottom-banner-text {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+
+/* Карусель - простая реализация на React */
+.home-carousel {
+  width: 100%;
+  position: relative;
+}
+
+.home-carousel-inner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-carousel-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+  pointer-events: none;
+}
+
+.home-carousel-item.active {
+  position: relative;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.home-carousel-control {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 0;
+  border-radius: 50%;
+  opacity: 0.8;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.home-carousel-control:hover {
+  color: #fff;
+  text-decoration: none;
+  outline: 0;
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.home-carousel-control-prev {
+  left: 10px;
+}
+
+.home-carousel-control-next {
+  right: 10px;
+}
+
+.home-carousel-control-icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-repeat: no-repeat;
+  background-position: 50%;
+  background-size: 100% 100%;
+}
+
+.home-carousel-control-prev .home-carousel-control-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.home-carousel-control-next .home-carousel-control-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.home-carousel-indicators {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  gap: 8px;
+}
+
+.home-carousel-indicator {
+  box-sizing: content-box;
+  flex: 0 1 auto;
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  margin: 0;
+  text-indent: -999px;
+  cursor: pointer;
+  background-color: #fff;
+  border: 0;
+  border-radius: 50%;
+  opacity: 0.5;
+  transition: opacity 0.6s ease;
+}
+
+.home-carousel-indicator:hover {
+  opacity: 0.75;
+}
+
+.home-carousel-indicator.active {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .home-promo-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .home-promo-text h1 {
+    font-size: 2rem;
+  }
+
+  .home-carousel-control {
+    display: none;
+  }
+}
+

@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Убираем синий цвет у ссылок */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: inherit;
+}
+
+a:focus {
+  outline: none;
+  color: inherit;
+}
+
+a:visited {
+  color: inherit;
+}
+
+/* Убираем синий цвет у выделенного текста */
+::selection {
+  background-color: rgba(236, 72, 153, 0.3);
+  color: inherit;
+}
+
+::-moz-selection {
+  background-color: rgba(236, 72, 153, 0.3);
+  color: inherit;
+}
+
+/* Убираем синий цвет у элементов формы при фокусе и заменяем на розовый */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;
+  border-color: rgb(236, 72, 153) !important;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1) !important;
+}
+
+/* Убираем синий цвет у кнопок при фокусе */
+button:focus {
+  outline: none !important;
+}
+
+/* Убираем синий цвет у select - заменяем на розовый */
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+select:focus {
+  outline: none !important;
+  border-color: rgb(236, 72, 153) !important;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1) !important;
+}
+
+/* Убираем синий цвет у option в select */
+option {
+  background-color: rgb(55, 65, 81) !important;
+  color: white !important;
+}
+
+/* Убираем синий цвет у date input */
+input[type="date"]:focus {
+  outline: none !important;
+  border-color: rgb(236, 72, 153) !important;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1) !important;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+/* Убираем синий цвет у autofill */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-text-fill-color: white !important;
+  -webkit-box-shadow: 0 0 0px 1000px rgb(55, 65, 81) inset !important;
+  border-color: rgb(107, 114, 128) !important;
+  transition: background-color 5000s ease-in-out 0s;
+  }
+
+/* Убираем синий цвет у всех элементов формы */
+input, textarea, select {
+  accent-color: rgb(236, 72, 153) !important;
+}

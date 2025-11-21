@@ -1,0 +1,103 @@
+.navbar {
+  background-color: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.dark {
+  background-color: #000;
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgb(219, 39, 119);
+  text-decoration: none;
+}
+
+.navbar-logo.dark {
+  color: rgb(244, 114, 182);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-link {
+  color: rgb(55, 65, 81);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-link.dark {
+  color: rgb(229, 231, 235);
+}
+
+.navbar-link:hover {
+  color: rgb(219, 39, 119);
+}
+
+.navbar-link.dark:hover {
+  color: rgb(244, 114, 182);
+}
+
+.navbar-user {
+  color: rgb(55, 65, 81);
+}
+
+.navbar-user.dark {
+  color: rgb(229, 231, 235);
+}
+
+.navbar-button {
+  background-color: rgb(219, 39, 119);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.navbar-button:hover {
+  background-color: rgb(190, 24, 93);
+}
+
+.navbar-theme-button {
+  background-color: rgb(229, 231, 235);
+  color: rgb(55, 65, 81);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.navbar-theme-button.dark {
+  background-color: rgb(55, 65, 81);
+  color: rgb(229, 231, 235);
+}
+
+.navbar-theme-button:hover {
+  background-color: rgb(209, 213, 219);
+}
+
+.navbar-theme-button.dark:hover {
+  background-color: rgb(75, 85, 99);
+}
+
